@@ -1,4 +1,4 @@
 Welcome to the aflak wiki!
 
-[天文学用語](https://github.com/aflak-vis/aflak/wiki/%E5%A4%A9%E6%96%87%E5%AD%A6%E7%94%A8%E8%AA%9E): 天文学 (Astronomy) の情報。観測データに関するものを中心に紹介。
+[天文学用語](https://github.com/aflak-vis/aflak/wiki/%E5%A4%A9%E6%96%87%E5%AD%A6%E7%94%A8%E8%AA%9E): 天文学 (Astronomy) の情報。観測データに関するものを中心に紹介。<br>
 [ノード一覧](https://github.com/aflak-vis/aflak/wiki/%E3%83%8E%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7): 現在aflakに実装されている/実装予定のノードを説明します。
