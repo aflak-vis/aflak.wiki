@@ -1,0 +1,24 @@
+# Latest report on aflak
+The latest report of this project was made at the 48th Symposium on Visualization in Japan.  
+You can download the manuscript from [here](https://fj.ics.keio.ac.jp/wp-content/uploads/2020/10/124.pdf) (in Japanese) for “Accurate visualization of velocity fields of multiple galaxies using a visual analysis framework for three-dimensional integral field spectroscopy data.”
+
+
+# Other publications
+## Journals
+1. Malik Olivier Boussejra, Rikuo Uchiki, Shunya Takekawa, Kazuya Matsubayashi, Yuriko Takeshima, Makoto Uemura, Issei Fujishiro: “aflak: Visual programming environment with macro support for collaborative and exploratory astronomical analysis,” _IIEEJ Transactions on Image Electronics and Visual Computing,_ Vol. 7, No. 2, pp.116―127, December, 2019, [Online Journal](https://www.iieej.org/journal/trans-on-ievc-vol-7-no-2/).
+1. Malik Olivier Boussejra, Rikuo Uchiki, Yuriko Takeshima, Kazuya Matsubayashi, Shunya Takekawa, Makoto Uemura, Issei Fujishiro: “aflak: Visual programming environment enabling end-to-end provenance management for analysis of astronomical datasets,” _Elsevier Journal of Visual Informatics,_ Vol. 3, No. 1, pp.1―8, March 21, 2019 [doi: [10.1016/j.visinf.2019.03.001](https://doi.org/10.1016/j.visinf.2019.03.001)].
+
+## Conferences/Symposiums
+### International conferences/symposiums
+1. Rikuo Uchiki, Malik Olivier Boussejra, Liyu Zhu, Yuriko Takeshima, Kazuya Matsubayashi, Makoto Uemura, Issei Fujishiro: “Accurate visualization of galaxy velocity field from three-dimensional integral field spectroscopy data,” in _Proceedings of EuroVis 2020,_ Poster track, pp. 37―39, Online, May 25―29, 2020 [doi: [10.2312/eurp.20201123](https://doi.org/10.2312/eurp.20201123)].
+1. Malik Olivier Boussejra, Shunya Takekawa, Rikuo Uchiki, Kazuya Matsubayashi, Yuriko Takeshima, Makoto Uemura, Issei Fujishiro: “aflak: Visual programming environment with quick feedback loop, tuned for multi-spectral astrophysical observations,” in _Proceedings of Astronomical Data Analysis Software & Systems (ADASS) XXVIII, Astronomical Society of the Pacific Conference Series,_ Short paper track, Vol. 523, pp. 245―248, College Park, Maryland, United States of America, November 11―15, 2018, [DL](http://www.aspbooks.org/a/volumes/article_details/?paper_id=39231).
+1. Malik Olivier Boussejra, Kazuya Matsubayashi, Yuriko Takeshima, Shunya Takekawa, Rikuo Uchiki, Makoto Uemura, Issei Fujishiro: “aflak: Pluggable visual programming environment with quick feedback loop tuned for multi-spectral astrophysical observations,” in _Proceedings of 2018 IEEE Scientific Visualization Conference (SciVis),_ Short paper track, pp. 72―76, Berlin, Germany, October 21―26, 2018 [doi: [10.1109/SciVis.2018.8823788](https://doi.org/10.1109/SciVis.2018.8823788)].
+
+### Domestic conferences/symposiums
+1. Rikuo Uchiki, Malik Olivier Boussejra, Liyu Zhu, Kazuya Matsubayashi, Yuriko Takeshima, Makoto Uemura, Issei Fujishiro: “Accurate visualization of velocity fields of multiple galaxies using a visual analysis framework for three-dimensional integral field spectroscopy data,” in _Proceedings of the 48th Symposium on Visualization in Japan,_ Online, September 24―26, 2020.
+1. Liyu Zhu, Rikuo Uchiki, Malik Olivier Boussejra, Kazuya Matsubayashi, Yuriko Takeshima, Makoto Uemura, Issei Fujishiro: “Visual analysis of emission lines from astronomical objects using modular visualization environment,” in _Proceedings of the 48th Symposium on Visualization in Japan,_ Online, September 24–26, 2020.
+1. Rikuo Uchiki, Malik Olivier Boussejra, Kazuya Matsubayashi, Yuriko Takeshima, Makoto Uemura, Issei Fujishiro: “AFLAK: Equivalent width map generation with modular visualization environment,” in _Proceedings of The Astronomical Society of Japan 2019 Spring Annual Meeting,_ Hosei University Koganei Campus, Koganei, Japan, March 14―17, 2019, [Abstract](http://www.asj.or.jp/nenkai/archive/2019a/pdf/R23a.pdf) (in Japanese).
+1. Malik Olivier Boussejra, Shunya Takekawa, Rikuo Uchiki, Kazuya Matsubayashi, Yuriko Takeshima, Makoto Uemura, Issei Fujishiro: “aflak: Visual programming environment for spectral data analysis,” in _Proceedings of Space Science Informatics Symposium FY2018,_ JAXA Sagamihara Campus, Sagamihara, Japan, February 15, 2019 [[JAXA Repository](https://jaxa.repo.nii.ac.jp/?action=pages_view_main&active_action=repository_view_main_item_detail&item_id=11743&item_no=1&page_id=13&block_id=21)] (in Japanese).
+
+## Presentations
+1. Issei Fujishiro, Malik Olivier Boussejra, Rikuo Uchiki: “aflak: Visual programming environment for visual analysis of integral field spectroscopy data,” in _Proceedings of Integral Field Units Meeting,_ National Astronomical Observatory of Japan, Mitaka, Japan, October 29―30, 2019, [Slide](http://www.ioa.s.u-tokyo.ac.jp/ifu/pdf/fujishiro-boussejra-uchiki.pdf) (in Japanese).
