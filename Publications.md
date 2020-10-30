@@ -6,7 +6,7 @@ You can download the manuscript from [here](https://fj.ics.keio.ac.jp/wp-content
 # Other publications
 ## Journals
 1. Malik Olivier Boussejra, Rikuo Uchiki, Shunya Takekawa, Kazuya Matsubayashi, Yuriko Takeshima, Makoto Uemura, Issei Fujishiro: “aflak: Visual programming environment with macro support for collaborative and exploratory astronomical analysis,” _IIEEJ Transactions on Image Electronics and Visual Computing,_ Vol. 7, No. 2, pp.116―127, December, 2019, [Online Journal](https://www.iieej.org/journal/trans-on-ievc-vol-7-no-2/).
-1. Malik Olivier Boussejra, Rikuo Uchiki, Yuriko Takeshima, Kazuya Matsubayashi, Shunya Takekawa, Makoto Uemura, Issei Fujishiro: “aflak: Visual programming environment enabling end-to-end provenance management for analysis of astronomical datasets,” _Elsevier Journal of Visual Informatics,_ Vol. 3, No. 1, pp.1―8, March 21, 2019 [doi: [10.1016/j.visinf.2019.03.001](https://doi.org/10.1016/j.visinf.2019.03.001)], Introduced on [Visualization in Astronomy Survey Website](https://mkcyoung.github.io/astro-vis-survis/).
+1. Malik Olivier Boussejra, Rikuo Uchiki, Yuriko Takeshima, Kazuya Matsubayashi, Shunya Takekawa, Makoto Uemura, Issei Fujishiro: “aflak: Visual programming environment enabling end-to-end provenance management for analysis of astronomical datasets,” _Elsevier Journal of Visual Informatics,_ Vol. 3, No. 1, pp.1―8, March 21, 2019 [doi: [10.1016/j.visinf.2019.03.001](https://doi.org/10.1016/j.visinf.2019.03.001)], Introduced at [Visualization in Astronomy Survey Website](https://mkcyoung.github.io/astro-vis-survis/).
 
 ## Conferences/Symposiums
 ### International conferences/symposiums
